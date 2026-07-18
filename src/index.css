@@ -282,3 +282,130 @@ section {
   color: #c9d1d9;
   font-size: 14px;
 }
+
+/* =========================
+   CONTACT SECTION
+========================= */
+
+.contact-card {
+  background: #0f172a;
+  border: 1px solid rgba(0, 255, 136, 0.15);
+  border-radius: 16px;
+  padding: 8px;
+  box-shadow: 0 15px 40px rgba(0, 255, 136, 0.08);
+  transition: 0.3s ease;
+}
+
+
+.contact-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(0, 255, 136, 0.5);
+  box-shadow: 
+    0 20px 50px rgba(0, 255, 136, 0.25),
+    0 0 25px rgba(0, 255, 136, 0.15);
+}
+
+
+/* Contact Icon */
+
+.contact-icon {
+  width: 50px;
+  height: 50px;
+  background: #141c25;
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #00ff88;
+  font-size: 22px;
+
+  transition: 0.3s ease;
+}
+
+
+.contact-card:hover .contact-icon {
+  transform: scale(1.12);
+  box-shadow: 0 0 20px rgba(0, 255, 136, 0.45);
+}
+
+
+/* Contact Heading */
+
+#contact h3 {
+  color: #ffffff;
+  font-weight: 700;
+}
+
+
+/* Contact Text */
+
+#contact p {
+  line-height: 1.8;
+}
+
+
+/* Contact Links */
+
+.contact-card a {
+  color: #c9d1d9;
+  font-size: 14px;
+  transition: 0.3s ease;
+}
+
+
+.contact-card a:hover {
+  color: #00ff88 !important;
+}
+
+
+/* Resume Button spacing */
+
+#contact .green-btn {
+  padding: 12px 28px;
+}
+
+
+/* Mobile Responsive */
+
+@media (max-width: 768px) {
+
+  #contact {
+    text-align: center;
+  }
+
+
+  .contact-card {
+    text-align: left;
+  }
+
+
+  .contact-icon {
+    width: 45px;
+    height: 45px;
+    font-size: 20px;
+  }
+
+}
+
+.hero-image {
+  width: 400px;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 50%;
+  box-shadow: 0 25px 50px rgba(0, 255, 136, 0.15);
+  transition: 0.3s ease;
+}
+
+.hero-image:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 30px 60px rgba(0, 255, 136, 0.35);
+}
+
+@media (max-width: 768px) {
+  .hero-image {
+    width: 280px;
+    height: 280px;
+  }
+}
