@@ -43,6 +43,9 @@ function NavbarComponent() {
             <Nav.Link href="#experience" className="nav-link-magic">
               Internships
             </Nav.Link>
+            <Nav.Link href="#education" className="nav-link-magic">
+              Education
+            </Nav.Link>
 
             <Nav.Link href="#contact" className="nav-link-magic">
               Contact
