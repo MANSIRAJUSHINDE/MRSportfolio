@@ -17,7 +17,12 @@ function Experience() {
       role: "Frontend Development Intern",
       company: "Pearlthoughts, Tamil Nadu (Remote)",
       duration: "22nd Jul 2025 – 18th Aug 2025"
-    }
+    },
+      {
+    role: "Full Stack Development",
+    company: "Infosys Springboard – Virtual Internship",
+    duration: "15th Jul 2026 – 20th Sep 2026"
+  }
   ];
 
   return (

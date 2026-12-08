@@ -51,7 +51,7 @@ function NavbarComponent() {
               Contact
             </Nav.Link>
 
-            <Button className="green-btn ms-lg-4 mt-3 mt-lg-0" href="https://drive.google.com/file/d/11AfBzek57SG2dOkm9tsYQO2z7hDGsJ7d/view?usp=drive_link" target="_blank">
+            <Button className="green-btn ms-lg-4 mt-3 mt-lg-0" href="https://drive.google.com/file/d/1aes1UF3zZ92LW2gNDSjWblJvK2p2vfl_/view?usp=drive_link">
               Resume
             </Button>
 
